@@ -1,0 +1,4 @@
+body{max-width:760px;margin:40px auto;padding:0 20px;font-family:system-ui,"Noto Sans JP",sans-serif;line-height:1.75;color:#1a1a1a}
+h1{font-size:1.7rem}h2{font-size:1.2rem;margin-top:2em;border-bottom:1px solid #ddd}
+nav a{margin-right:1em}footer{margin-top:3em;font-size:.9rem;color:#555;border-top:1px solid #ddd;padding-top:1em}
+.yt{display:inline-block;background:#f00;color:#fff;font-weight:bold;padding:2px 10px;border-radius:6px}
